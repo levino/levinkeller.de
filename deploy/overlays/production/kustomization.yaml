@@ -5,4 +5,4 @@ resources:
 images:
 - name: ghcr.io/levino/levinkeller.de
   newName: ghcr.io/levino/levinkeller.de
-  newTag: 954a5bf9e394af92ac598bc829fe561bf1a44cf2
+  newTag: b31332aac19b406d852a0b59d29c5c449ec79402
