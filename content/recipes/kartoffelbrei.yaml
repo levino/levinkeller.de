@@ -1,0 +1,26 @@
+title: Kartoffelbrei
+servings: für 4 Personen
+time: ca. 35 Min.
+description: Klassischer Kartoffelbrei mit Milch und Butter – auf 1 kg Kartoffeln kommen etwa 250 ml Milch.
+process:
+  action: mit Salz und Muskat abschmecken
+  with:
+    - action: nach und nach unterrühren, bis der Brei cremig ist
+      with:
+        - action:
+            - in Salzwasser ca. 20 Min. weich kochen
+            - abgießen, 2 Min. im offenen Topf ausdampfen lassen
+            - stampfen oder durch die Presse drücken
+          with:
+            - ingredient: 1 kg mehligkochende Kartoffeln
+              action: schälen, vierteln
+        - action: zusammen warm werden lassen, nicht kochen
+          with:
+            - 250 ml Milch
+            - 60 g Butter
+    - Salz
+    - Muskatnuss
+tips:
+  - Faustregel ca. 4 Teile Kartoffeln zu 1 Teil Milch. Lieber erst ⅔ der Milch nehmen und nachgießen – je nach Kartoffel wird es sonst zu flüssig.
+  - Die Milch warm zugeben, kalte Milch macht den Brei kleistrig und kühlt ihn aus.
+  - Nicht mit dem Pürierstab oder Mixer arbeiten, sonst wird der Brei zäh.
