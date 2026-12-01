@@ -1,0 +1,44 @@
+title: Pasta mit Scampi, Knoblauch und Kirschtomaten
+servings: für 4 Personen
+time: ca. 25 Min.
+description: Schnelle Pasta mit Garnelen in Knoblauch, Chili und Weißwein, dazu ein paar Kirschtomaten für Frische und Saft.
+process:
+  action: Petersilie, Zitronenschale und -saft unterheben, sofort servieren
+  with:
+    - action: mit Butter und etwas Nudelwasser 1 Min. durchschwenken, bis es sämig ist
+      with:
+        - action: Garnelen zugeben, 2–3 Min. garen, bis sie rosa sind
+          with:
+            - action: mit Weißwein ablöschen, 2 Min. einkochen
+              with:
+                - action: Tomaten zugeben, 3–5 Min. braten, bis sie weich werden
+                  with:
+                    - action: bei mittlerer Hitze 1 Min. anschwitzen, nicht bräunen
+                      with:
+                        - ingredient: 4 EL Olivenöl
+                          action: in großer Pfanne erhitzen
+                        - ingredient: 4 Knoblauchzehen
+                          action: in dünne Scheiben schneiden
+                          bowl: Knoblauch
+                        - ingredient: 1 rote Chili oder ½ TL Chiliflocken
+                          action: fein hacken
+                          bowl: Knoblauch
+                    - ingredient: 250 g Kirschtomaten oder 2 große Tomaten
+                      action: halbieren bzw. entkernen und würfeln
+                - 100 ml Weißwein
+            - ingredient: 400 g rohe Garnelen, geschält
+              action: Darm entfernen, trocken tupfen, salzen
+        - ingredient: 400 g Spaghetti oder Linguine
+          action: in Salzwasser al dente kochen, 1 Tasse Nudelwasser aufheben
+        - 1 EL Butter
+    - ingredient: ½ Bund Petersilie
+      action: hacken
+      bowl: Zitrone
+    - ingredient: 1 Bio-Zitrone
+      action: Schale abreiben, Saft auspressen
+      bowl: Zitrone
+tips:
+  - Große Tomaten vierteln, die wässrigen Kerne herauslöffeln und das Fruchtfleisch in ca. 1 cm große Würfel schneiden, sonst wird die Sauce wässrig.
+  - Ohne Tomaten wird es ein klassisches „Aglio e olio“ mit Scampi – dann etwas mehr Olivenöl und Nudelwasser nehmen.
+  - Tiefgekühlte Garnelen im Kühlschrank auftauen lassen und gut trocken tupfen, sonst kochen sie statt zu braten.
+  - Die Pasta so aufsetzen, dass sie fertig ist, wenn die Garnelen in die Pfanne kommen.
