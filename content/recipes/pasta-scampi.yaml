@@ -11,7 +11,7 @@ process:
           with:
             - action: mit Weißwein ablöschen, 2 Min. einkochen
               with:
-                - action: Tomaten zugeben, 3 Min. braten, bis sie weich werden
+                - action: Tomaten zugeben, 3–5 Min. braten, bis sie weich werden
                   with:
                     - action: bei mittlerer Hitze 1 Min. anschwitzen, nicht bräunen
                       with:
@@ -23,8 +23,8 @@ process:
                         - ingredient: 1 rote Chili oder ½ TL Chiliflocken
                           action: fein hacken
                           bowl: Knoblauch
-                    - ingredient: 250 g Kirschtomaten
-                      action: halbieren
+                    - ingredient: 250 g Kirschtomaten oder 2 große Tomaten
+                      action: halbieren bzw. entkernen und würfeln
                 - 100 ml Weißwein
             - ingredient: 400 g rohe Garnelen, geschält
               action: Darm entfernen, trocken tupfen, salzen
@@ -38,6 +38,7 @@ process:
       action: Schale abreiben, Saft auspressen
       bowl: Zitrone
 tips:
+  - Große Tomaten vierteln, die wässrigen Kerne herauslöffeln und das Fruchtfleisch in ca. 1 cm große Würfel schneiden, sonst wird die Sauce wässrig.
   - Ohne Tomaten wird es ein klassisches „Aglio e olio“ mit Scampi – dann etwas mehr Olivenöl und Nudelwasser nehmen.
   - Tiefgekühlte Garnelen im Kühlschrank auftauen lassen und gut trocken tupfen, sonst kochen sie statt zu braten.
   - Die Pasta so aufsetzen, dass sie fertig ist, wenn die Garnelen in die Pfanne kommen.
