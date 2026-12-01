@@ -1,0 +1,30 @@
+title: Milchreis mit brauner Butter und Zimtzucker
+servings: für 4 Personen
+time: ca. 40 Min.
+description: Einfacher, cremiger Milchreis aus einem Topf – das Besondere ist die nussige braune Butter obendrauf.
+process:
+  action: Milchreis in Schalen füllen, mit Zimtzucker bestreuen, braune Butter darüberträufeln
+  with:
+    - action:
+        - unter Rühren aufkochen
+        - zugedeckt bei kleinster Hitze 30 Min. quellen lassen, ab und zu umrühren
+      with:
+        - ingredient: 1 l Milch
+          action: im Topf erhitzen
+        - ingredient: 250 g Milchreis
+          bowl: Reis
+        - ingredient: 2 EL Zucker
+          bowl: Reis
+        - ingredient: 1 Päckchen Vanillezucker
+          bowl: Reis
+        - ingredient: 1 Prise Salz
+          bowl: Reis
+    - ingredient: 50 g Butter
+      action: im kleinen Topf goldbraun bräunen, bis sie nussig duftet
+    - action: mischen
+      with:
+        - 3 EL Zucker
+        - 1 TL Zimt
+tips:
+  - Die Butter erst bräunen, wenn der Reis fast fertig ist. Sie ist in 3–5 Min. so weit und brennt danach schnell an.
+  - Rundkornreis wird am cremigsten. Langkornreis geht auch, bleibt aber körniger.
